@@ -91,7 +91,7 @@ In an extreme scenario, the other applications can be reset:
 #. Purge all RabbitMQ queues
 #. Drop the PostgreSQL databases for Kingfisher Process
 #. `Deploy the service <https://ocdsdeploy.readthedocs.io/en/latest/deploy/deploy.html>`__ to recreate the databases
-#. Run the `Django migrations <https://ocdsdeploy.readthedocs.io/en/latest/deploy/data-support.html#docker-apps>`__
+#. Run the `Django migrations <https://ocdsdeploy.readthedocs.io/en/latest/deploy/servers/data-support.html#docker-apps>`__
 
 .. note::
 
