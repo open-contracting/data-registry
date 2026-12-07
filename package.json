@@ -1,6 +1,5 @@
 {
   "name": "data-registry",
-  "version": "1.0.1",
   "packageManager": "pnpm@11.9.0",
   "devDependencies": {
     "autoprefixer": "^10.4.16",
