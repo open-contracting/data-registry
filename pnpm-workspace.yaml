@@ -1,5 +1,7 @@
 minimumReleaseAge: 10080
 trustPolicy: no-downgrade
+trustPolicyExclude:
+  - chromium-bidi # Published from Chromium, without provenance
 allowBuilds:
   '@parcel/watcher': false # via esbuild-sass-plugin
   bootstrap-vue: false
