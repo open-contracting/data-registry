@@ -1,0 +1,15 @@
+-c ../requirements_base.txt
+dj-database-url
+django
+django-modeltranslation
+#flatterer
+gunicorn[setproctitle]
+markdown-it-py
+#ocdscardinal
+psycopg
+requests
+scrapyloganalyzer
+sentry-sdk
+yapw[perf]
+
+furo
